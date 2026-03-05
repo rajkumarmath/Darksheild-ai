@@ -26,6 +26,11 @@ class AnalyzeResponse(BaseModel):
     scan_id: str
     timestamp: datetime
     url: Optional[str]
+
+    ai_summary: str 
+    recommendation: str
+
+    
     detected_patterns: List[PatternEvidence]
     risk_score: RiskScore
     trust_score: RiskScore
@@ -34,4 +39,5 @@ class AnalyzeResponse(BaseModel):
 class PatternDetail(BaseModel):
     name: str
     description: str
+
     examples: List[str]
